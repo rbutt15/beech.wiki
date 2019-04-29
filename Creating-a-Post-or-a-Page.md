@@ -6,6 +6,6 @@
 5. Create another new line and add `<date>` and `</date>` if you are writing a blog post, if not read on. Add a publication date in between
 6. Create yet another new line and add `<body>` and `</body>` then add your body text in between
 
-# Creating the html file
+# Creating the HTML file and uploading
 1. Duplicate the html template file for the correct page type from the release you should have downloaded. Open it in a plain text or code editor such as Notepad and change the / in `<xsl:template match="/">` to the name of your xml file you created in the last part (eg. helloworld.xml)
 2. Then upload both of these files to your webserver (they could be in different folders, but if you followed the last step they must be in the same)
